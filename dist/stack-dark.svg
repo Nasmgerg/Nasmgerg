@@ -10,27 +10,27 @@
 <text x="40" y="127" font-size="16" fill="#eadfe2">JavaScript</text>
 <rect x="180" y="117" width="170" height="10" rx="5" fill="#241a1d"/>
 <rect x="180" y="117" width="170.0" height="10" rx="5" fill="#e0243a"/>
-<text x="400" y="127" font-size="15" fill="#a08890" text-anchor="end">24%</text>
-<text x="40" y="161" font-size="16" fill="#eadfe2">C#</text>
+<text x="400" y="127" font-size="15" fill="#a08890" text-anchor="end">22%</text>
+<text x="40" y="161" font-size="16" fill="#eadfe2">Python</text>
 <rect x="180" y="151" width="170" height="10" rx="5" fill="#241a1d"/>
-<rect x="180" y="151" width="129.6" height="10" rx="5" fill="#c41f33"/>
+<rect x="180" y="151" width="143.0" height="10" rx="5" fill="#c41f33"/>
 <text x="400" y="161" font-size="15" fill="#a08890" text-anchor="end">18%</text>
-<text x="40" y="195" font-size="16" fill="#eadfe2">PHP</text>
+<text x="40" y="195" font-size="16" fill="#eadfe2">C#</text>
 <rect x="180" y="185" width="170" height="10" rx="5" fill="#241a1d"/>
-<rect x="180" y="185" width="129.4" height="10" rx="5" fill="#a51a2c"/>
-<text x="400" y="195" font-size="15" fill="#a08890" text-anchor="end">18%</text>
-<text x="40" y="229" font-size="16" fill="#eadfe2">Python</text>
+<rect x="180" y="185" width="129.6" height="10" rx="5" fill="#a51a2c"/>
+<text x="400" y="195" font-size="15" fill="#a08890" text-anchor="end">17%</text>
+<text x="40" y="229" font-size="16" fill="#eadfe2">PHP</text>
 <rect x="180" y="219" width="170" height="10" rx="5" fill="#241a1d"/>
-<rect x="180" y="219" width="127.9" height="10" rx="5" fill="#871626"/>
-<text x="400" y="229" font-size="15" fill="#a08890" text-anchor="end">18%</text>
+<rect x="180" y="219" width="129.4" height="10" rx="5" fill="#871626"/>
+<text x="400" y="229" font-size="15" fill="#a08890" text-anchor="end">17%</text>
 <text x="40" y="263" font-size="16" fill="#eadfe2">Java</text>
 <rect x="180" y="253" width="170" height="10" rx="5" fill="#241a1d"/>
 <rect x="180" y="253" width="64.8" height="10" rx="5" fill="#6c1220"/>
-<text x="400" y="263" font-size="15" fill="#a08890" text-anchor="end">9%</text>
+<text x="400" y="263" font-size="15" fill="#a08890" text-anchor="end">8%</text>
 <text x="40" y="297" font-size="16" fill="#eadfe2">HTML</text>
 <rect x="180" y="287" width="170" height="10" rx="5" fill="#241a1d"/>
 <rect x="180" y="287" width="53.7" height="10" rx="5" fill="#55101b"/>
-<text x="400" y="297" font-size="15" fill="#a08890" text-anchor="end">8%</text>
+<text x="400" y="297" font-size="15" fill="#a08890" text-anchor="end">7%</text>
 <rect x="460.0" y="104" width="91.0" height="34" rx="17" fill="#1d1215" stroke="#e0243a" stroke-width="1.2"/>
 <text x="505.5" y="126" font-size="15" fill="#e0243a" text-anchor="middle">Laravel</text>
 <rect x="561.0" y="104" width="118.0" height="34" rx="17" fill="#1d1215" stroke="#e0243a" stroke-width="1.2"/>
@@ -55,15 +55,15 @@
 <text x="501.0" y="258" font-size="15" fill="#e0243a" text-anchor="middle">Phaser</text>
 <rect x="552.0" y="236" width="100.0" height="34" rx="17" fill="#1d1215" stroke="#e0243a" stroke-width="1.2"/>
 <text x="602.0" y="258" font-size="15" fill="#e0243a" text-anchor="middle">Three.js</text>
-<text x="880" y="152" font-size="46" font-weight="700" fill="#e0243a">262</text>
+<text x="880" y="152" font-size="46" font-weight="700" fill="#e0243a">287</text>
 <text x="880" y="178" font-size="14" fill="#a08890">contributions</text>
 <text x="1030" y="152" font-size="46" font-weight="700" fill="#e0243a">6</text>
 <text x="1030" y="178" font-size="14" fill="#a08890">day streak</text>
 <text x="880" y="248" font-size="46" font-weight="700" fill="#e0243a">45</text>
 <text x="880" y="274" font-size="14" fill="#a08890">days on track</text>
-<text x="1030" y="248" font-size="46" font-weight="700" fill="#e0243a">11</text>
+<text x="1030" y="248" font-size="46" font-weight="700" fill="#e0243a">12</text>
 <text x="1030" y="274" font-size="14" fill="#a08890">public builds</text>
-<text x="1160" y="334" font-size="12" fill="#a08890" text-anchor="end">updated 2026-12-22</text>
+<text x="1160" y="334" font-size="12" fill="#a08890" text-anchor="end">updated 2026-12-23</text>
 <rect x="430" y="34" width="1" height="274" fill="#2a1a20"/>
 <rect x="850" y="34" width="1" height="274" fill="#2a1a20"/>
 </svg>
